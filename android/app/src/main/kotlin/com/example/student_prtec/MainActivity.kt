@@ -1,4 +1,4 @@
-package com.example.student_prtec
+package com.prtec.app
 
 import io.flutter.embedding.android.FlutterActivity
 

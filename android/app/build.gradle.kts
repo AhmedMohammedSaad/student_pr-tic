@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.student_prtec"
+    namespace = "com.prtec.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973"
 
